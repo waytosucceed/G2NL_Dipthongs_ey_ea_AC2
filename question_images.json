@@ -1,0 +1,118 @@
+[
+  {
+    "questionNo": "Q14.",
+    "question": "Which word has the \"e\" sound? ",
+    
+    "optionsImages": [
+      "./images/1.jpg",
+      "./images/2.jpg",
+      "./images/3.jpg"
+    ],
+    "correct": 2,
+    "optionsAudio": [
+      "./sound/cat.mp3",
+      "./sound/dog.mp3",
+      "./sound/sea.mp3"
+    ]
+  },
+  {
+    "questionNo": "Q15.",
+    "question": " Find the word with the \"ea\" spelling:",
+    
+    "optionsImages": [
+      "./images/5.jpg",
+      "./images/6.jpg",
+      "./images/7.jpg",
+      "./images/8.jpg"
+    ],
+    "correct":1,
+    "optionsAudio": [
+      "./sound/tree.mp3",
+      "./sound/read.mp3",
+      "./sound/see.mp3",
+      "./sound/free.mp3"
+    ]
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Which word rhymes with \"seat\"? ",
+    
+    "optionsImages": [
+      "./images/9.jpg",
+      "./images/10.jpg",
+      "./images/11.jpg"
+    ],
+    "correct": 1,
+    "optionsAudio": [
+      "./sound/cat.mp3",
+      "./sound/feat.mp3",
+      "./sound/hot.mp3"
+    ]
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Pick the odd one out:",
+    
+    "optionsImages": [
+      "./images/13.jpg",
+      "./images/14.jpg",
+      "./images/16.jpg"
+    ],
+    "correct": 2,
+    "optionsAudio": [
+      "./sound/beak.mp3",
+      "./sound/peak.mp3",
+      "./sound/book.mp3"
+    ]
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Choose the word that ends with “ey”:",
+    
+    "optionsImages": [
+      "./images/17.jpg",
+      "./images/18.jpg",
+      "./images/19.jpg"
+    ],
+    "correct": 1,
+    "optionsAudio": [
+      "./sound/play.mp3",
+      "./sound/monkey.mp3",
+      "./sound/run.mp3"
+    ]
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Which word has the same vowel sound as \"feet\"?",
+    
+    "optionsImages": [
+      "./images/29.jpg",
+      "./images/30.jpg",
+      "./images/31.jpg"
+    ],
+    "correct": 0,
+    "optionsAudio": [
+      "./sound/feat.mp3",
+      "./sound/felt.mp3",
+      "./sound/fat.mp3"
+    ]
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which word has a different sound?",
+    
+    "optionsImages": [
+      "./images/33.jpg",
+      "./images/34.jpg",
+      "./images/35.jpg"
+    ],
+    "correct": 1,
+    "optionsAudio": [
+      "./sound/bead.mp3",
+      "./sound/head.mp3",
+      "./sound/read.mp3"
+    ]
+  }
+      
+  ]
+  

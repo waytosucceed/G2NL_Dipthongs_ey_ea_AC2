@@ -1,0 +1,267 @@
+[
+    {
+      "questionNo": "Q1.",
+      "question": "What sound do you hear in the word \"read\"?",
+      "Q_sound":"./sound/read.mp3",
+      "options": [
+        {
+          "text": "Long \"e\"",
+          "audio": ""
+        },
+        {
+          "text": "Long \"a\"",
+          "audio": ""
+        }
+      ],
+      "correct": 0,
+      "secondImg":"./images/read.jpg"
+    },
+    {
+        "questionNo": "Q2.",
+        "question": "Hear the word and choose the correct spelling:",
+        "Q_sound":"./sound/fear.mp3",
+        "options": [
+          {
+            "text": "Fear",
+            "audio": ""
+          },
+          {
+            "text": "Feer",
+            "audio": ""
+          },
+          {
+            "text": "Faer",
+            "audio": ""
+          }
+        ],
+        "correct": 0,
+        "secondImg":"./images/fear.jpg"
+      },
+      {
+        "questionNo": "Q3. ",
+        "question": "Hear the word: Fill in the blank:<br> \"I like to ____ books.\"",
+        "Q_sound":"./sound/read.mp3",
+        "options": [
+          {
+            "text": "Reed",
+            "audio": ""
+          },
+          {
+            "text": "Read",
+            "audio": ""
+          },
+          {
+            "text": "Red",
+            "audio": ""
+          }
+        ],
+        "correct": 1,
+        "secondImg":"./images/read.jpg"
+      },
+      {
+        "questionNo": "Q4.",
+        "question": "Hear the word: Which word rhymes with this word? ",
+        "Q_sound":"./sound/tree.mp3",
+        "options": [
+          {
+            "text": "Free",
+            "audio": "./sound/free.mp3"
+          },
+          {
+            "text": "Fry",
+            "audio": "./sound/fry.mp3"
+          },{
+            "text": "Far",
+            "audio": "./sound/far.mp3"
+          }
+        ],
+        "correct": 0,
+        "secondImg":"./images/tree.jpg"
+      },{
+        "questionNo": "Q5.",
+        "question": "Hear the word and complete the spelling:<br>GR__T",
+        "Q_sound":"./sound/great.mp3",
+        "options": [
+          {
+            "text": "EE",
+            "audio": ""
+          },
+          {
+            "text": "EA",
+            "audio": ""
+          },
+          {
+            "text": "EY",
+            "audio": ""
+          }
+        ],
+        "correct": 1,
+        "secondImg":"./images/great.jpg"
+      },
+      
+      {
+        "questionNo": "Q6.",
+        "question": "Hear the word and choose the word which rhymes with this word:",
+        "Q_sound":"./sound/teach.mp3",
+        "options": [
+          {
+            "text": "Touch",
+            "audio": "./sound/touch.mp3"
+          },
+          {
+            "text": "Beach",
+            "audio": "./sound/beach.mp3"
+          },
+          {
+            "text": "Bench",
+            "audio": "./sound/bench.mp3"
+          }
+        ],
+        "correct": 1,
+        "secondImg":"./images/teach.jpg"
+      },
+      {
+        "questionNo": "Q7.",
+        "question": "What do you do with food?",
+        "Q_sound":"",
+        "options": [
+          {
+            "text": "Eat",
+            "audio": ""
+          },
+          {
+            "text": "Ear",
+            "audio": ""
+          },
+          {
+            "text": "Eye",
+            "audio": ""
+          }
+        ],
+        "correct": 0
+      },
+      {
+        "questionNo": "Q8.",
+        "question": "Which word has the “e” sound like in “bee”?",
+        "Q_sound":"./sound/bee.mp3",
+        "options": [
+          {
+            "text": "Key",
+            "audio": "./sound/key.mp3"
+          },
+          {
+            "text": "Prey",
+            "audio": "./sound/prey.mp3"
+          },
+          {
+            "text": "Obey",
+            "audio": "./sound/obey.mp3"
+          }
+        ],
+        "correct": 0,
+        "secondImg":"./images/bee.jpg"
+      },
+      {
+        "questionNo": "Q9.",
+        "question": "What sound does \"ea\" make in \"beach\"?",
+        "Q_sound":"./sound/beach.mp3",
+        "options": [
+          {
+            "text": "Short \"e\"",
+            "audio": ""
+          },
+          {
+            "text": "Long \"e\"",
+            "audio": ""
+          },
+          {
+            "text": "Short \"a\"",
+            "audio": ""
+          }
+        ],
+        "correct": 1,
+        "secondImg":"./images/beach.jpg"
+      },
+      {
+        "questionNo": "Q10.",
+        "question": "Which word has the “ey” sound like in “they”?",
+        "Q_sound":"./sound/they.mp3",
+        "options": [
+          {
+            "text": "Key",
+            "audio": "./sound/key.mp3"
+          },
+          {
+            "text": "Grey",
+            "audio": "./sound/grey.mp3"
+          },
+          {
+            "text": "Monkey",
+            "audio": "./sound/monkey.mp3"
+          }
+        ],
+        "correct": 1,
+        "secondImg":"./images/they.jpg"
+      },
+      {
+        "questionNo": "Q11.",
+        "question": "Which word has the “ey” sound like in “key”?",
+        "Q_sound":"./sound/key.mp3",
+        "options": [
+          {
+            "text": "Honey",
+            "audio": "./sound/honey.mp3"
+          },
+          {
+            "text": "Obey",
+            "audio": "./sound/obey.mp3"
+          },
+          {
+            "text": "They",
+            "audio": "./sound/they.mp3"
+          }
+        ],
+        "correct": 0,
+        "secondImg":"./images/key.jpg"
+      },
+      {
+        "questionNo": "Q12.",
+        "question": "Which word has the “ey” sound like /a/?",
+        "Q_sound":"./sound/a.mp3",
+        "options": [
+          {
+            "text": "key",
+            "audio": "./sound/key.mp3"
+          },
+          {
+            "text": "They",
+            "audio": "./sound/they.mp3"
+          },
+          {
+            "text": "Honey",
+            "audio": "./sound/honey.mp3"
+          }
+        ],
+        "correct": 1,
+        "secondImg":"./images/a.jpg"
+      },
+      {
+        "questionNo": "Q13.",
+        "question": "What's the \"ea\" sound:",
+        "Q_sound":"./sound/break.mp3",
+        "options": [
+          {
+            "text": "🔉",
+            "audio": "./sound/ee.mp3"
+          },
+          {
+            "text": "🔉",
+            "audio": "./sound/a.mp3"
+          }
+          
+        ],
+        "correct": 1,
+        "secondImg":"./images/break.jpg"
+      }
+  ]
+  
